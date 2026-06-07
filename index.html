@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Misha Surendar — Art Portfolio</title>
+  <meta name="description" content="The art portfolio of Misha Surendar — ink works, still life, plant & nature studies, human anatomy and lens-based works." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-text">
+      <span>M</span><span>I</span><span>S</span><span>H</span><span>A</span>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follow" id="cursorFollow"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav-logo">
+      <span class="logo-mark">M</span>
+      <span class="logo-text">Misha Surendar</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#ink" data-nav>Ink</a>
+      <a href="#still-life" data-nav>Still Life</a>
+      <a href="#plant" data-nav>Plant</a>
+      <a href="#nature" data-nav>Nature</a>
+      <a href="#anatomy" data-nav>Anatomy</a>
+      <a href="#lens" data-nav>Lens</a>
+      <a href="#contact" data-nav class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#ink">Ink Based Works</a>
+    <a href="#still-life">Still Life</a>
+    <a href="#plant">Plant Study</a>
+    <a href="#nature">Nature Study</a>
+    <a href="#anatomy">Human Anatomy</a>
+    <a href="#lens">Lens Based Works</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="images/cover.jpg" alt="" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="line"></span>
+        <span>An Art Portfolio · 2026</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="word">Portfolio</span>
+        <span class="word italic">of</span>
+        <span class="word author">Misha Surendar</span>
+      </h1>
+      <p class="hero-subtitle">
+        A collection of works across ink, colour pencil, acrylic,
+        watercolour and the photographic lens — exploring stillness,
+        nature, anatomy, and ritual.
+      </p>
+      <div class="hero-actions">
+        <a href="#ink" class="btn btn-primary">
+          <span>Explore the Work</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <a href="#index" class="scroll-cue" aria-label="Scroll to index">
+      <span>Scroll</span>
+      <span class="cue-line"></span>
+    </a>
+  </section>
+
+  <!-- Index -->
+  <section class="index" id="index">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">00</span>
+        <h2 class="section-title">Index</h2>
+        <span class="section-rule"></span>
+      </div>
+      <ol class="index-list">
+        <li>
+          <a href="#ink">
+            <span class="idx-num">01</span>
+            <span class="idx-title">Ink Based Works</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">03</span>
+          </a>
+        </li>
+        <li>
+          <a href="#still-life">
+            <span class="idx-num">02</span>
+            <span class="idx-title">Still Life</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">04</span>
+          </a>
+        </li>
+        <li>
+          <a href="#plant">
+            <span class="idx-num">03</span>
+            <span class="idx-title">Plant Study</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">05</span>
+          </a>
+        </li>
+        <li>
+          <a href="#nature">
+            <span class="idx-num">04</span>
+            <span class="idx-title">Nature Study</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">06</span>
+          </a>
+        </li>
+        <li>
+          <a href="#anatomy">
+            <span class="idx-num">05</span>
+            <span class="idx-title">Human Anatomy</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">07</span>
+          </a>
+        </li>
+        <li>
+          <a href="#lens">
+            <span class="idx-num">06</span>
+            <span class="idx-title">Lens Based Works</span>
+            <span class="idx-dots"></span>
+            <span class="idx-page">08&nbsp;–&nbsp;09</span>
+          </a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Ink -->
+  <section class="gallery" id="ink">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 class="section-title">Ink Based Works</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/ink-solitude.jpg" alt="Solitude — ink drawing of a koi fish among lotuses" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Solitude</h3>
+            <p class="meta">21 × 15 cm · Ink on paper</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/ink-home.jpg" alt="Home is where I am — detailed ink drawing of a turtle with coral on its back" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Home is where I am</h3>
+            <p class="meta">15 × 21 cm · Ink on paper</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Still Life -->
+  <section class="gallery" id="still-life">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Still Life</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/still-brushes.jpg" alt="Untitled — colour pencil drawing of paint brushes" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">29.7 × 42 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/still-heavy.jpg" alt="Do You Feel Heavy? — acrylic painting of red lipstick and nail polish" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Do You Feel Heavy?</h3>
+            <p class="meta">29.7 × 42 cm · Acrylics</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plant -->
+  <section class="gallery" id="plant">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Plant Study</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/plant-succulent.jpg" alt="Untitled — colour pencil drawing of a succulent" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">29.7 × 42 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/plant-tulips.jpg" alt="Untitled — colour pencil drawing of red tulips" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">42 × 29.7 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nature -->
+  <section class="gallery" id="nature">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Nature Study</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/nature-lemons.jpg" alt="Untitled — colour pencil drawing of lemons" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">29.7 × 42 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/nature-radish.jpg" alt="Untitled — colour pencil drawing of a sliced radish with roots" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">56.5 × 38 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anatomy -->
+  <section class="gallery" id="anatomy">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">05</span>
+        <h2 class="section-title">Human Anatomy</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/anatomy-lips.jpg" alt="Untitled — colour pencil drawing of glossy red lips" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">12.2 × 15.5 cm · Colour pencils</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card" data-zoom>
+          <div class="art-frame">
+            <img src="images/anatomy-eyes.jpg" alt="Through his eyes — watercolour portrait of a woman in a saree" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Through his eyes</h3>
+            <p class="meta">53 × 40 cm · Water colours</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lens -->
+  <section class="gallery" id="lens">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Lens Based Works</h2>
+        <span class="section-rule"></span>
+      </div>
+      <div class="grid grid-2">
+        <figure class="art-card photo" data-zoom>
+          <div class="art-frame">
+            <img src="images/lens-1.jpg" alt="Untitled — photograph of a ritual performer holding fire" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">Photography</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card photo" data-zoom>
+          <div class="art-frame">
+            <img src="images/lens-2.png" alt="Untitled — photograph of a green-faced ritual performer with garlands" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">Photography</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card photo" data-zoom>
+          <div class="art-frame">
+            <img src="images/lens-3.png" alt="Untitled — back view of a silver-masked ritual performer" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">Photography</p>
+          </figcaption>
+        </figure>
+        <figure class="art-card photo" data-zoom>
+          <div class="art-frame">
+            <img src="images/lens-4.png" alt="Untitled — front view of a silver-masked ritual performer" loading="lazy" />
+            <div class="art-zoom-hint">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+              <span>View</span>
+            </div>
+          </div>
+          <figcaption>
+            <h3>Untitled</h3>
+            <p class="meta">Photography</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head center">
+        <span class="section-num">07</span>
+        <h2 class="section-title">Let's Talk</h2>
+        <span class="section-rule center"></span>
+      </div>
+      <p class="contact-lede">
+        Open to commissions, collaborations and conversations about art.
+      </p>
+      <div class="contact-grid">
+        <a href="mailto:misha.surendar@gmail.com" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-10 6L2 7"/>
+            </svg>
+          </div>
+          <div class="contact-meta">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">misha.surendar@gmail.com</span>
+          </div>
+          <svg class="contact-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M7 17 17 7M9 7h8v8"/>
+          </svg>
+        </a>
+        <a href="tel:+918951190747" class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-meta">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">+91 89511 90747</span>
+          </div>
+          <svg class="contact-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M7 17 17 7M9 7h8v8"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">M</span>
+        <div>
+          <div class="footer-name">Misha Surendar</div>
+          <div class="footer-tag">Artist · Illustrator · Photographer</div>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <span>© <span id="year"></span> Misha Surendar.</span>
+        <span class="dot">·</span>
+        <span>All artwork rights reserved.</span>
+      </div>
+      <a href="#top" class="footer-top" aria-label="Back to top">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m18 15-6-6-6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lb-prev" id="lbPrev" aria-label="Previous">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button class="lb-next" id="lbNext" aria-label="Next">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <figure class="lb-figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption class="lb-caption">
+        <span id="lbTitle"></span>
+        <span class="dot">·</span>
+        <span id="lbMeta"></span>
+      </figcaption>
+    </figure>
+    <div class="lb-counter"><span id="lbIndex">1</span> / <span id="lbTotal">14</span></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
